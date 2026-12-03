@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Rapid Wave Rafting</title>
+    <meta name="description"
+      content="Contact Rapid Wave Rafting for trip reservations, general inquiries, white water rafting questions, and river base directions.">
+    <meta name="author" content="Kehinde Adegboye">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.jpg" alt="Rapid Wave Rafting Logo" width="120">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-header">
+            <h1>Rapid Wave Rafting</h1>
+            <p>123 Main River Street<br>
+               Kolob, California<br>
+               +1 999-999-9999<br>
+               info@rapidwaverafting.com</p>
+        </section>
+
+        <div class="contact-grid">
+            <div class="map-container">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d12614.234567890123!2d-119.538329!3d37.865101!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                  allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Rapid Wave Rafting Location Map"></iframe>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="form-row">
+                    <label for="fullname">Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Placeholder" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="useremail">Email</label>
+                    <input type="email" id="useremail" name="useremail" placeholder="Placeholder" required>
+                </div>
+
+                <fieldset class="purpose-group">
+                    <legend>Message Purpose</legend>
+                    <div class="radio-options">
+                        <label for="purpose-general">
+                            <input type="radio" id="purpose-general" name="purpose" value="general" required>
+                            General Inquiry
+                        </label>
+                        <label for="purpose-reservation">
+                            <input type="radio" id="purpose-reservation" name="purpose" value="reservation">
+                            Reservation Question
+                        </label>
+                        <label for="purpose-suggestion">
+                            <input type="radio" id="purpose-suggestion" name="purpose" value="suggestion">
+                            Website Suggestion
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="form-textarea">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+                </div>
+
+                <div class="form-checkbox">
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        Please Subscribe me to the monthly newsletter
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn">Get in Touch!</button>
+            </form>
+        </div>
+
+        <section class="employees">
+            <h2>We Are Here to Serve You</h2>
+            <figure>
+                <img src="images/employee1.jpg" alt="Sarah Jenkins, Lead River Guide">
+                <figcaption>Sarah Jenkins — Lead River Guide</figcaption>
+            </figure>
+            <figure>
+                <img src="images/employee2.jpg" alt="Marcus Vance, Trip Coordinator">
+                <figcaption>Marcus Vance — Trip Coordinator</figcaption>
+            </figure>
+            <figure>
+                <img src="images/employee3.jpg" alt="Elena Morales, Safety Director">
+                <figcaption>Elena Morales — Safety Director</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rapid Wave Rafting | Kehinde Adegboye</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook Icon" width="32" height="32">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="LinkedIn Icon" width="32" height="32">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram Icon" width="32" height="32">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
